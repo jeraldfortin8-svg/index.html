@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin Dashboard</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f4f8;
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    header h1 {
+      color: #2563eb;
+      margin: 0;
+    }
+    .dashboard {
+      max-width: 900px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+    .card:hover {
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+    .card h2 {
+      margin: 10px 0 15px;
+      color: #16a34a;
+      font-size: 22px;
+    }
+    .card p {
+      font-size: 16px;
+      color: #555;
+      margin-bottom: 20px;
+    }
+    .card button {
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    .card button:hover {
+      background: #1e40af;
+    }
+    footer {
+      margin-top: 40px;
+      text-align: center;
+      color: #777;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Admin Dashboard</h1>
+    <p>Manage your business items and orders</p>
+  </header>
+
+  <section class="dashboard">
+    <div class="card">
+      <h2>Manage Items</h2>
+      <p>Add, update, or remove business items from your inventory.</p>
+      <button>Go to Items</button>
+    </div>
+
+    <div class="card">
+      <h2>View Orders</h2>
+      <p>Check current and past orders placed by customers.</p>
+      <button>Go to Orders</button>
+    </div>
+
+    <div class="card">
+      <h2>Sales Reports</h2>
+      <p>Analyze sales data and track your business growth.</p>
+      <button>View Reports</button>
+    </div>
+
+    <div class="card">
+      <h2>Customer Management</h2>
+      <p>Manage customer accounts and details.</p>
+      <button>Manage Customers</button>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Your Business Name
+  </footer>
+</body>
+</html>
